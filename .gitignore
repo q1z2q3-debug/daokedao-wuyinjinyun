@@ -1,0 +1,6 @@
+dist/apk-wyj/build/
+dist/apk-wyj/app/build/
+dist/apk-wyj/app/src/main/assets/
+dist/apk-wyj/.debug.keystore
+*.idsig
+__pycache__/
